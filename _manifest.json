@@ -1,0 +1,56 @@
+{
+  "files": [
+    {
+      "path": "src/main.tsx",
+      "description": "App entry point (boilerplate — do not edit)"
+    },
+    {
+      "path": "src/index.css",
+      "description": "Global CSS reset (do not edit)"
+    },
+    {
+      "path": "src/types/index.ts",
+      "description": "All TypeScript interfaces and types: Note, NoteColor, SortOption, FilterState"
+    },
+    {
+      "path": "src/data/mockData.ts",
+      "description": "10 realistic seed notes used to pre-populate the app on first load"
+    },
+    {
+      "path": "src/hooks/useNotes.ts",
+      "description": "Custom hook managing notes CRUD state with localStorage persistence and filter/sort logic"
+    },
+    {
+      "path": "src/components/Header.tsx",
+      "description": "Header: app title, global search input, and Add Note button"
+    },
+    {
+      "path": "src/components/FilterBar.tsx",
+      "description": "FilterBar: tag filter pills and sort dropdown below the header"
+    },
+    {
+      "path": "src/components/NoteCard.tsx",
+      "description": "NoteCard: masonry card rendering note title/content/tags with pin, color-change, edit, delete actions"
+    },
+    {
+      "path": "src/components/NoteModal.tsx",
+      "description": "NoteModal: full create/edit form modal with title, content, color picker, and tag management"
+    },
+    {
+      "path": "src/components/EmptyState.tsx",
+      "description": "EmptyState: friendly illustration and CTA shown when no notes match the current filter"
+    },
+    {
+      "path": "src/components/StatsBar.tsx",
+      "description": "StatsBar: counts for total notes, pinned notes, and unique tags displayed as stat pills"
+    },
+    {
+      "path": "src/pages/NotesPage.tsx",
+      "description": "NotesPage: replaced masonry columns layout with CSS Grid so notes render in proper left-to-right, top-to-bottom sequence"
+    },
+    {
+      "path": "src/App.tsx",
+      "description": "App: root component rendering NotesPage and injecting global animation styles"
+    }
+  ]
+}
